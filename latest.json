@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.1.0",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.0.exe",
-  "notes": "Primera versión: mesas, comandas, cocina, cobro, caja y cortes, inventario, reportes, pedidos de SoftGala Kiosko y licencias de Licencias SoftGala.",
+  "version": "0.1.1",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.1.exe",
+  "notes": "Licencias propias: ahora se usan licencias del proyecto «SoftGala Food POS» de Licencias SoftGala (v1.7.3 o superior). Las licencias de Chongqing POS ya no sirven aquí.",
   "date": "2026-12-20"
 }
