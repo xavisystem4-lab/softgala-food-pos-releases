@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.2.2",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.2.2.exe",
-  "notes": "Reportes nuevos, como en Chongqing: Resumen (venta por hora o por día, más y menos vendidos, meseros y formas de pago), Más vendidos y Menos vendidos por categoría, Meseros con propinas, y Todos los reportes.\nCada reporte tiene Vista previa, Excel y PDF.\nLos montos negativos se muestran como −$.",
+  "version": "0.2.3",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.2.3.exe",
+  "notes": "Cabecera rediseñada: íconos con nombre, usuario con su inicial y selector de modo Día / Noche / Automático (noche de 7 p.m. a 7 a.m.).\nBarra inferior ordenada, sin textos encimados.\nEn el cobro, los textos ya no se salen de los recuadros.\nModo noche revisado en cobro, inventario, reportes, PIN y libreta.",
   "date": "2026-12-21"
 }
