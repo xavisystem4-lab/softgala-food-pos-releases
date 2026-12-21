@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.1.9",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.9.exe",
-  "notes": "Cobro rediseñado: todo cabe en una sola ventana, sin scroll.\nLa propina se asigna al mesero de la cuenta y se puede cambiar al cobrar.\nNueva opción «Cambiar mesero» en Más… de la comanda.\nCaja y cortes muestra las propinas por mesero.\nNuevo teclado de PIN para autorizaciones (también con el teclado de la computadora).\nDespués de actualizar, la app se vuelve a abrir sola.",
-  "date": "2026-12-20"
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.2.0.exe",
+  "notes": "Cada producto de la comanda tiene su bote de basura para quitarlo (o cancelarlo si ya se envió).\nNueva Libreta para anotaciones: pendientes, encargos y recados, con importantes y hechas.\nNueva barra inferior: Dólar y Fondo con botón Cambiar (con PIN de supervisor), Abrir cajón y Libreta.",
+  "date": "2026-12-21"
 }
