@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.1.7",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.7.exe",
-  "notes": "Nueva pantalla de cobro: propina, imprimir cuenta, descuento, crédito a empleado, efectivo, dólares, tarjeta, transferencia, pago mixto y cortesía con PIN.\nPagos en dólares con el tipo de cambio del turno; el cambio se da en pesos.\nAl abrir turno se elige turno y cajera, el fondo y el valor del dólar.\nEl corte muestra los dólares recibidos.\nLa tecla ESC cierra ventanas y te regresa.",
+  "version": "0.1.9",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.9.exe",
+  "notes": "Cobro rediseñado: todo cabe en una sola ventana, sin scroll.\nLa propina se asigna al mesero de la cuenta y se puede cambiar al cobrar.\nNueva opción «Cambiar mesero» en Más… de la comanda.\nCaja y cortes muestra las propinas por mesero.\nNuevo teclado de PIN para autorizaciones (también con el teclado de la computadora).\nDespués de actualizar, la app se vuelve a abrir sola.",
   "date": "2026-12-20"
 }
