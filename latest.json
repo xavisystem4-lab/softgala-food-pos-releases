@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.2.1",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.2.1.exe",
-  "notes": "Inventario nuevo, como en Chongqing: Existencias (Suficiente, Bajo mínimo, Agotado y valor del inventario), Toma de inventario, Lista de compras por proveedor, Recetas y costeo, y Movimientos.\nEntrada de mercancía con varios insumos a la vez; Merma o ajuste con PIN de supervisor.\nLos insumos ahora tienen área, proveedor y máximo para calcular compras.\nReportes de inventario con vista previa, Excel y PDF.",
+  "version": "0.2.2",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.2.2.exe",
+  "notes": "Reportes nuevos, como en Chongqing: Resumen (venta por hora o por día, más y menos vendidos, meseros y formas de pago), Más vendidos y Menos vendidos por categoría, Meseros con propinas, y Todos los reportes.\nCada reporte tiene Vista previa, Excel y PDF.\nLos montos negativos se muestran como −$.",
   "date": "2026-12-21"
 }
