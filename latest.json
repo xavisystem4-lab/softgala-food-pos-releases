@@ -1,7 +1,7 @@
 {
   "app": "SoftGala Food POS",
-  "version": "0.1.5",
-  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.5.exe",
-  "notes": "Nueva ventana de actualización, más clara.\nInstalador con la imagen de SoftGala Food POS.\nAl tocar un producto, vuela a la comanda.\nAl abrir una mesa hay que elegir al mesero.\nProductos como Botones, con Fotos o en Lista.\nLogo difuminado de fondo en el área de productos.",
+  "version": "0.1.6",
+  "url": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-food-pos-releases/main/instaladores/SoftGalaFoodPOS-Setup-0.1.6.exe",
+  "notes": "La tecla ESC cierra ventanas y te regresa (de la comanda a Mesas).\nNueva ventana de actualización, más clara.\nInstalador con la imagen de SoftGala Food POS.\nAl tocar un producto, vuela a la comanda.\nAl abrir una mesa hay que elegir al mesero.\nProductos como Botones, con Fotos o en Lista.",
   "date": "2026-12-20"
 }
